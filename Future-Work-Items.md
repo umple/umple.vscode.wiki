@@ -1,0 +1,3 @@
+- graphviz dot viewer
+- compile and run java generated code.
+- highlight runtime exceptions in file. 
