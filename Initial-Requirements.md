@@ -1,0 +1,2 @@
+- Notify user of umple errors and warnings.
+- Notify user java compilation errors.
